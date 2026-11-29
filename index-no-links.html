@@ -888,8 +888,149 @@
 
   <!-- Begin PORTFOLIO -->
 
-  <!-- Empty placeholder -->
-  <div class="col-lg-4 d-none d-lg-block"></div>
+  <!-- Row 1: AI agents (MCP server + agent loop on Cloudflare Workers AI) -->
+
+  <div class="col-lg-4 col-sm-6">
+    <div class="portfolio-box">
+      <img class="img-fluid" src="img/portfolio/thumbnails/golang-citibike-agent.jpg" alt="NYC Citi Bike Buddy, an AI agent that finds bikes and open docks">
+      <div class="portfolio-box-caption">
+        <div class="portfolio-box-caption-content">
+            <div class="project-category text-faded">
+              Go
+            </div>
+            <div class="project-category text-faded">
+              MCP
+            </div>
+            <div class="project-category text-faded">
+              AI Agent
+            </div>
+            <div class="project-category text-faded">
+              Cloudflare
+            </div>
+          <div class="project-name">
+            <!-- Falls back to the source repo if GOLANG_CITIBIKE_AGENT_URL isn't set for this build. -->
+            <a href="${GOLANG_CITIBIKE_AGENT_URL:-http://github.com/incerto13/golang-citibike-agent}" target="_blank" title="live-demo">
+              NYC Citi Bike Buddy
+            </a>
+          </div>
+          <div class="project-code">
+            <a href="http://github.com/incerto13/golang-citibike-agent" target="_blank">
+              Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-4 col-sm-6">
+    <div class="portfolio-box">
+      <img class="img-fluid" src="img/portfolio/thumbnails/fastapi-restaurant-agent.jpg" alt="Should I eat here?, an AI agent that reads NYC restaurant inspections">
+      <div class="portfolio-box-caption">
+        <div class="portfolio-box-caption-content">
+            <div class="project-category text-faded">
+              Python
+            </div>
+            <div class="project-category text-faded">
+              FastAPI
+            </div>
+            <div class="project-category text-faded">
+              MCP
+            </div>
+            <div class="project-category text-faded">
+              AI Agent
+            </div>
+          <div class="project-name">
+            <!-- Falls back to the source repo if FASTAPI_RESTAURANT_AGENT_URL isn't set for this build. -->
+            <a href="${FASTAPI_RESTAURANT_AGENT_URL:-http://github.com/incerto13/fastapi-restaurant-agent}" target="_blank" title="live-demo">
+              Should I Eat Here?
+            </a>
+          </div>
+          <div class="project-code">
+            <a href="http://github.com/incerto13/fastapi-restaurant-agent" target="_blank">
+              Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-4 col-sm-6">
+    <div class="portfolio-box">
+      <img class="img-fluid" src="img/portfolio/thumbnails/go-angular-premier-league-agent.jpg" alt="Premier League tables computed from match results, with an AI agent">
+      <div class="portfolio-box-caption">
+        <div class="portfolio-box-caption-content">
+            <div class="project-category text-faded">
+              Go
+            </div>
+            <div class="project-category text-faded">
+              Angular
+            </div>
+            <div class="project-category text-faded">
+              PostgreSQL
+            </div>
+            <div class="project-category text-faded">
+              MCP
+            </div>
+            <div class="project-category text-faded">
+              AI Agent
+            </div>
+          <div class="project-name">
+            <!-- Falls back to the source repo if ANGULAR_PREMIER_LEAGUE_URL isn't set for this build. -->
+            <a href="${ANGULAR_PREMIER_LEAGUE_URL:-http://github.com/incerto13/go-angular-premier-league-agent}" target="_blank" title="live-demo">
+              Premier League Agent
+            </a>
+          </div>
+          <div class="project-code">
+            <a href="http://github.com/incerto13/go-angular-premier-league-agent" target="_blank">
+              Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- End AI Agents Row -->
+
+  <!-- Row 2: node-ecommerce, Project Storm (client work), django-blog -->
+
+  <div class="col-lg-4 col-sm-6">
+      <div class="portfolio-box">
+        <img class="img-fluid" src="img/portfolio/thumbnails/node-ecommerce.png" alt="">
+        <div class="portfolio-box-caption">
+          <div class="portfolio-box-caption-content">
+            <div class="project-category text-faded">
+              Node
+            </div>
+            <div class="project-category text-faded">
+                Express
+              </div>
+            <div class="project-category text-faded">
+              Mongo
+            </div>
+            <div class="project-category text-faded">
+              Payments
+            </div>
+            <div class="project-category text-faded">
+              Stripe
+            </div>
+            <div class="project-name">
+              <!-- Falls back to the source repo if NODE_ECOMMERCE_URL isn't set for this build. -->
+              <a href="${NODE_ECOMMERCE_URL:-http://github.com/incerto13/node-ecommerce}" target="_blank" title="live-demo">
+                Ecommerce
+              </a>
+            </div>
+            <div class="project-code">
+              <a href="http://github.com/incerto13/node-ecommerce" target="_blank">
+                Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
   <!-- Client work: no public source, so the links open screen recordings in the
        on-page video player (js/video-dialog.js). Without JS they open the MP4 directly. -->
@@ -934,10 +1075,34 @@
     </div>
   </div>
 
-  <!-- Empty placeholder -->
-  <div class="col-lg-4 d-none d-lg-block"></div>
+    <div class="col-lg-4 col-sm-6">
+      <div class="portfolio-box">
+        <img class="img-fluid" src="img/portfolio/thumbnails/django-blog.png" alt="">
+        <div class="portfolio-box-caption">
+          <div class="portfolio-box-caption-content">
+            <div class="project-category text-faded">
+              Django
+            </div>
+            <div class="project-category text-faded">
+              PostgreSQL
+            </div>
+            <div class="project-name">
+              <!-- Falls back to the source repo if DJANGO_BLOG_URL isn't set for this build. -->
+              <a href="${DJANGO_BLOG_URL:-http://github.com/incerto13/django-blog}" target="_blank" title="live-demo">
+                Tax Blog
+              </a>
+            </div>
+            <div class="project-code">
+              <a href="http://github.com/incerto13/django-blog" target="_blank">
+                Source Code
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  <!-- End Client Work Row -->
+  <!-- End Second Row -->
 
   <div class="col-lg-4 col-sm-6">
     <div class="portfolio-box" >
@@ -1168,87 +1333,6 @@
       </div>
     </div>
 
-
-  <!-- End Second Row -->
-
-  <!-- End Third Row -->
-
-  <!-- Empty placehoder -->
-  <div class="col-lg-4 d-none d-lg-block"></div>
-  
-  <div class="col-lg-4 col-sm-6">
-      <div class="portfolio-box">
-        <img class="img-fluid" src="img/portfolio/thumbnails/node-ecommerce.png" alt="">
-        <div class="portfolio-box-caption">
-          <div class="portfolio-box-caption-content">
-            <div class="project-category text-faded">
-              Node
-            </div>
-            <div class="project-category text-faded">
-                Express
-              </div>
-            <div class="project-category text-faded">
-              Mongo
-            </div>
-            <div class="project-category text-faded">
-              Payments
-            </div>
-            <div class="project-category text-faded">
-              Stripe
-            </div>
-            <div class="project-name">
-              <!-- Falls back to the source repo if NODE_ECOMMERCE_URL isn't set for this build. -->
-              <a href="${NODE_ECOMMERCE_URL:-http://github.com/incerto13/node-ecommerce}" target="_blank" title="live-demo">
-                Ecommerce
-              </a>
-            </div>
-            <div class="project-code">
-              <a href="http://github.com/incerto13/node-ecommerce" target="_blank">
-                Source Code
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  <!-- Empty placehoder -->
-  <div class="col-lg-4 d-none d-lg-block"></div>
-
-    <!-- End Fourth Row -->
-
-    <!-- End Fifth Row -->
-
-    <div class="col-lg-4 d-none d-lg-block"></div>
-
-    <div class="col-lg-4 col-sm-6">
-      <div class="portfolio-box">
-        <img class="img-fluid" src="img/portfolio/thumbnails/django-blog.png" alt="">
-        <div class="portfolio-box-caption">
-          <div class="portfolio-box-caption-content">
-            <div class="project-category text-faded">
-              Django
-            </div>
-            <div class="project-category text-faded">
-              PostgreSQL
-            </div>
-            <div class="project-name">
-              <!-- Falls back to the source repo if DJANGO_BLOG_URL isn't set for this build. -->
-              <a href="${DJANGO_BLOG_URL:-http://github.com/incerto13/django-blog}" target="_blank" title="live-demo">
-                Tax Blog
-              </a>
-            </div>
-            <div class="project-code">
-              <a href="http://github.com/incerto13/django-blog" target="_blank">
-                Source Code
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-lg-4 d-none d-lg-block"></div>
           
     </section>
 
